@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: url-shortener
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/mydatabase
+    username: myuser
+    password: password
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+
+rate-limit:
+  enabled: true
+  post-urls:
+    capacity: 10
+    refill: 10
+    window: 1m
+
+base:
+  url: https://mailroso.com
